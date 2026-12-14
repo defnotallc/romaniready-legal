@@ -145,8 +145,7 @@ Both products can be tested with a Sandbox Apple ID:
 - RomaniReady Premium Monthly ($9.99/month) — Product ID: com.defnota.RomaniReady.premium.monthly
 - RomaniReady Lifetime ($99.99) — Product ID: com.defnota.RomaniReady.premium.lifetime
 
-Sandbox Apple ID: [sandbox email]
-Password: [sandbox password]
+Sandbox account credentials: provided in App Store Connect review notes (not stored in this repository).
 
 PERMISSIONS
 - Location: Requested only when the user opens the Consulate Locator section. Not requested at launch.

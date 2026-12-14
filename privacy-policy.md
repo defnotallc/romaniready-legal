@@ -1,7 +1,7 @@
 # Privacy Policy — RomaniReady
 
 **Effective Date:** August 29, 2026  
-**Last Updated:** August 29, 2026  
+**Last Updated:** December 13, 2026  
 **App Name:** RomaniReady  
 **Developer:** Definitely Not A LLC  
 **Contact:** defnota.official@gmail.com
@@ -32,7 +32,7 @@ When you use the Profile section of RomaniReady, you may enter personal informat
 - Citizenship pathway (descent, naturalization, reacquisition, or residence)
 - Scheduled interview or ANC appointment dates
 
-**This information is stored exclusively on your device** using Apple's local storage and iCloud Key-Value store (for cross-device sync between your own devices). It is never uploaded to our servers or shared with third parties, except as needed to generate content within the app (such as personalized interview answers and Romanian practice phrases).
+**This information is stored exclusively on your device** using Apple's local storage and iCloud Key-Value store (for cross-device sync between your own devices). We do not operate servers that receive it, and the app does not send it to us or to any third party; personalized content such as interview answers and practice phrases is generated on your device. Data synced through iCloud is handled by Apple under Apple's privacy policy.
 
 ### 1.2 Information Collected Automatically
 
@@ -44,6 +44,14 @@ AdMob's data collection is governed by Google's Privacy Policy:
 https://policies.google.com/privacy
 
 Users in applicable regions will see a consent dialog (powered by Google's User Messaging Platform) before personalized ads are shown. You may opt out of personalized advertising at any time through your device's privacy settings under **Settings → Privacy & Security → Tracking**.
+
+**Reference-values update (GitHub)**
+
+Each time RomaniReady launches, it requests a small public file of reference values (such as fee and wage figures) from `raw.githubusercontent.com`, hosted by GitHub, and caches the result on your device. The request contains no profile information. As with any web request, GitHub receives your device's IP address and is governed by GitHub's privacy statement: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+**Notifications**
+
+If you enable study reminders or add an interview or appointment date, RomaniReady asks for permission to send notifications. Reminders are scheduled locally on your device; their content (including any dates you entered) is not sent to us or to any third party. You can turn notifications off at any time in iOS Settings.
 
 **Apple Analytics and Crash Reporting**
 
