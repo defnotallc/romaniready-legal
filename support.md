@@ -2,14 +2,14 @@
 
 **App:** RomaniReady — Romanian Citizenship Prep  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** romani@defnota.com
 
 ---
 
 ## Get Help
 
 For support, feedback, or feature requests:  
-**Email:** defnota.official@gmail.com
+**Email:** romani@defnota.com
 
 We typically respond within 1–2 business days.
 
@@ -70,7 +70,7 @@ Tap **Go Premium** on any premium-gated screen, then tap **Restore Purchase** at
 Open **iOS Settings → [your name] → Subscriptions → RomaniReady → Cancel Subscription**. Your access continues until the end of the current billing period.
 
 **I was charged but premium features are locked. What do I do?**  
-Force-quit the app and relaunch it. If the issue persists, tap **Go Premium → Restore Purchase**. If it still doesn't resolve, contact us at defnota.official@gmail.com with your Apple Order ID.
+Force-quit the app and relaunch it. If the issue persists, tap **Go Premium → Restore Purchase**. If it still doesn't resolve, contact us at romani@defnota.com with your Apple Order ID.
 
 **Can I get a refund?**  
 Refunds are handled by Apple. Visit [reportaproblem.apple.com](https://reportaproblem.apple.com) to request a refund.
@@ -109,7 +109,7 @@ The Consulate Locator uses your approximate location to find nearby Romanian con
 
 ## Contact Us
 
-**Email:** defnota.official@gmail.com  
+**Email:** romani@defnota.com  
 **GitHub:** https://github.com/defnotallc  
 **Privacy Policy:** https://github.com/defnotallc/romaniready-legal/blob/main/privacy-policy.md  
 **Terms of Use:** https://github.com/defnotallc/romaniready-legal/blob/main/terms-of-use.md

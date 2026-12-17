@@ -4,7 +4,7 @@
 **Last Updated:** August 29, 2026  
 **App Name:** RomaniReady  
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com
+**Contact:** romani@defnota.com
 
 ---
 
@@ -180,7 +180,7 @@ We reserve the right to terminate or suspend your access to RomaniReady at any t
 For questions about these Terms of Use:
 
 **Definitely Not A LLC**  
-Email: defnota.official@gmail.com  
+Email: romani@defnota.com  
 GitHub: https://github.com/defnotallc
 
 ---

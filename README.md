@@ -3,7 +3,7 @@
 Public legal, privacy, and marketing documents for RomaniReady — a Romanian citizenship interview preparation and language study app for iOS.
 
 **Developer:** Definitely Not A LLC  
-**Contact:** defnota.official@gmail.com  
+**Contact:** romani@defnota.com  
 **App Store:** RomaniReady (bundle ID: `com.defnota.RomaniReady`)  
 **Source Repo:** https://github.com/defnotallc/RomaniReady
 
